@@ -97,6 +97,10 @@ Vertical SaaS is where "shaped for everyone" hurts the most — and where genera
 
 - **[open-books](https://github.com/clawnify/open-books)** — EU-compliance-first accounting and tax filing: e-invoicing (Peppol, UBL, Factur-X), VAT, XBRL/SBR.
 
+#### Generate your own `Fatture in Cloud`
+
+- **[open-fatturazione-elettronica](https://github.com/clawnify/open-fatturazione-elettronica)** — Italian e-invoicing cockpit on your Fatture in Cloud account: issued invoices, outstanding & overdue tracking, and a JSON API your agent can drive to chase late payers.
+
 ## Data & Internal Tools
 
 #### Generate your own `Clay`
